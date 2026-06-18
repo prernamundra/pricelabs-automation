@@ -1,0 +1,14 @@
+{
+  "listingId": "VRMREALTY___252",
+  "date1": "Choose Monday, June 22th, 2026",
+  "date2": "Choose Tuesday, June 23th, 2026",
+  "date3": "Choose Wednesday, June 24th, 2026",
+  "date4": "Choose Thursday, June 25th, 2026",
+  "date5": "2026-06-26",
+  "date6": "2026-06-27",
+  "value1": "17",
+  "value2": "173",
+  "value3": "10",
+  "invalidValue": "abc",
+  "outOfRangeValue": "-100"
+}

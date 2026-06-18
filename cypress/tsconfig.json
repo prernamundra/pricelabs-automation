@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    // 1. target: Compiles your TypeScript down to ES5 JavaScript (so older browsers can read it).
+    "target": "es2020",
+    // 2. lib: Tells TypeScript which global APIs exist. "dom" means browser objects (like window, document) are allowed.
+    "lib": [
+      "es2020",
+      "dom"
+    ],
+    // 3. types: Loads global autocomplete definitions. "cypress" registers cy, Cypress, describe, it, etc.
+    "types": [
+      "cypress",
+      "cypress-real-events"
+    ],
+    // 4. allowJs: Allows you to mix both JavaScript (.js) and TypeScript (.ts) files in the same project.
+    "allowJs": true,
+    // 5. skipLibCheck: Skips checking type definitions in node_modules to speed up compiling.
+    "skipLibCheck": true,
+    // 6. esModuleInterop: Allows you to use 'import x from "y"' for standard Node.js packages.
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "bundler",
+    "noEmit": true
+  },
+  // 7. include: Specifies which files in this folder TypeScript should check.
+  "include": [
+    "**/*.ts",
+    "**/*.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "cypress/reports"
+  ]
+}
